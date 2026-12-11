@@ -46,9 +46,6 @@ The Employee Management System provides a centralized platform for managing empl
 
 ## Screenshots
 
-
-## Screenshots
-
 ### 1. Employee Management
 ![Employee Management](employee-management.png)
 
