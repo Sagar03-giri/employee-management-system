@@ -45,6 +45,7 @@ The Employee Management System provides a centralized platform for managing empl
 - Structured backend using controller, service and repository layers.
 
 
+
 ## Screenshots
 
 ### 1. Employee Management
