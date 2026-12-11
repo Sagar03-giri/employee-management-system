@@ -75,7 +75,11 @@ The Employee Management System provides a centralized platform for managing empl
 
 ## Source Code
 
-The source code repository is kept private. This public repository provides project information, features, technology stack and application documentation.
+The complete source code is maintained in a separate private GitHub repository.
+
+[View Private Source Code Repository](https://github.com/Sagar03-giri/employee-management-system-source)
+
+*Private repository. 
 
 ## Author
 
