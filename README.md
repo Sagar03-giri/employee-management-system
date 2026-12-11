@@ -46,7 +46,33 @@ The Employee Management System provides a centralized platform for managing empl
 
 ## Screenshots
 
-Application screenshots will be added here.
+
+## Screenshots
+
+### 1. Employee Management
+![Employee Management](employee-management.png)
+
+### 2. Admin Dashboard
+![Admin Dashboard](admin-dashboard.png)
+
+### 3. Department Management
+![Department Management](department-management.png)
+
+### 4. Attendance Management
+![Attendance Management](attendance-management.png)
+
+### 5. Employee Attendance
+![Employee Attendance](employee-attendence.png)
+
+### 6. Employee Leave
+![Employee Leave](employee-leave.png)
+
+### 7. Employee Profile
+![Employee Profile](employee-profile.png)
+
+### 8. Leave Management
+![Leave Management](leave-management.png)
+
 
 ## Source Code
 
