@@ -1,2 +1,65 @@
-# employee-management-system
-A Java-based Employee Management System built using Spring Boot, MySQL and modern web technologies.
+# Employee Management System
+
+A full-stack Employee Management System built using Java, Spring Boot and MySQL to simplify employee administration and workforce management.
+
+## Overview
+
+The Employee Management System provides a centralized platform for managing employee information, departments, attendance and leave requests through role-based access.
+
+## Key Features
+
+- **Employee Management:** Create, view, update and manage employee records.
+- **Department Management:** Organize employees by department.
+- **Authentication & Authorization:** Secure login with role-based access for Admin and Employee.
+- **Attendance Management:** Employee check-in, check-out and attendance records.
+- **Leave Management:** Apply for leave and manage leave requests.
+- **Role-Based Dashboard:** Separate functionality for administrators and employees.
+- **Database Integration:** Persistent data storage using MySQL.
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Language | Java |
+| Backend | Spring Boot |
+| ORM | Spring Data JPA, Hibernate |
+| Database | MySQL |
+| Frontend | HTML, CSS, JavaScript |
+| Build Tool | Maven |
+| Server | Embedded Apache Tomcat |
+
+## Application Modules
+
+1. Authentication and User Management
+2. Employee Management
+3. Department Management
+4. Attendance Management
+5. Leave Management
+
+## Project Highlights
+
+- RESTful API-based backend architecture.
+- Database integration using Spring Data JPA and Hibernate.
+- Role-based access control.
+- Separate Admin and Employee workflows.
+- Structured backend using controller, service and repository layers.
+
+## Screenshots
+
+Application screenshots will be added here.
+
+## Source Code
+
+The source code repository is kept private. This public repository provides project information, features, technology stack and application documentation.
+
+## Author
+
+**Shivsagar Giri**
+
+Java Backend Developer
+
+[GitHub Profile](https://github.com/Sagar03-giri)
+
+---
+
+*This project is part of my Java Backend Development portfolio.*
