@@ -47,28 +47,29 @@ The Employee Management System provides a centralized platform for managing empl
 ## Screenshots
 
 ### 1. Employee Management
-![Employee Management](employee-management.png)
+![Employee Management](https://github.com/Sagar03-giri/employee-management-system/raw/main/employee-management.png)
 
 ### 2. Admin Dashboard
-![Admin Dashboard](admin-dashboard.png)
+![Admin Dashboard](https://github.com/Sagar03-giri/employee-management-system/raw/main/admin-dashboard.png)
 
 ### 3. Department Management
-![Department Management](department-management.png)
+![Department Management](https://github.com/Sagar03-giri/employee-management-system/raw/main/department-management.png)
 
 ### 4. Attendance Management
-![Attendance Management](attendance-management.png)
+![Attendance Management](https://github.com/Sagar03-giri/employee-management-system/raw/main/attendance-management.png)
 
 ### 5. Employee Attendance
-![Employee Attendance](employee-attendence.png)
+![Employee Attendance](https://github.com/Sagar03-giri/employee-management-system/raw/main/employee-attendence.png)
 
 ### 6. Employee Leave
-![Employee Leave](employee-leave.png)
+![Employee Leave](https://github.com/Sagar03-giri/employee-management-system/raw/main/employee-leave.png)
 
 ### 7. Employee Profile
-![Employee Profile](employee-profile.png)
+![Employee Profile](https://github.com/Sagar03-giri/employee-management-system/raw/main/employee-profile.png)
 
 ### 8. Leave Management
-![Leave Management](leave-management.png)
+![Leave Management](https://github.com/Sagar03-giri/employee-management-system/raw/main/leave-management.png)
+
 
 
 ## Source Code
