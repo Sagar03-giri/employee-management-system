@@ -44,6 +44,7 @@ The Employee Management System provides a centralized platform for managing empl
 - Separate Admin and Employee workflows.
 - Structured backend using controller, service and repository layers.
 
+
 ## Screenshots
 
 ### 1. Employee Management
@@ -69,7 +70,6 @@ The Employee Management System provides a centralized platform for managing empl
 
 ### 8. Leave Management
 ![Leave Management](https://github.com/Sagar03-giri/employee-management-system/raw/main/leave-management.png)
-
 
 
 ## Source Code
